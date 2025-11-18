@@ -1,0 +1,9 @@
+[package]
+name    = "demo"
+version = "0.1.0"
+edition = "2021"
+ 
+[dependencies]
+anchor-lang = "0.32.1"
+bytemuck    = { version = "1.23.1", features = ["derive", "min_const_generics"] }
+serde       = "1.0"
